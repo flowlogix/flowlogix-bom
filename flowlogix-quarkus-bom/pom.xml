@@ -141,7 +141,7 @@
                 <!-- Version mirrors the OmniFaces release it wraps -->
                 <groupId>io.quarkiverse.omnifaces</groupId>
                 <artifactId>quarkus-omnifaces</artifactId>
-                <version>5.5.7</version>
+                <version>5.5.8</version>
             </dependency>
             <dependency>
                 <!-- Version mirrors the MyFaces release it wraps -->
