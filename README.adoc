@@ -1,6 +1,7 @@
-= FlowLogix Bill of Materials (BOM)
+= Flow Logix BOM: No-Boilerplate Dependency Versions
 
-The `flowlogix-bom` project simplifies dependency management for Jakarta EE and related projects by providing a curated set of tested and compatible dependency versions.
+One import for a curated set of tested, compatible dependency versions for Jakarta EE and related projects. +
+Part of Flow Logix: No-Boilerplate Java. Documentation: https://docs.flowlogix.com/components#section-bom[docs.flowlogix.com^]
 
 This BOM is frequently updated (once a week on-average).
 

@@ -7,7 +7,7 @@
     <packaging>pom</packaging>
 
     <name>Flow Logix BOM</name>
-    <description>Bill of Materials for Jakarta EE projects</description>
+    <description>No-boilerplate dependency versions: tested, compatible versions for Jakarta EE projects</description>
     <url>https://github.com/flowlogix/flowlogix-bom</url>
 
     <scm>
