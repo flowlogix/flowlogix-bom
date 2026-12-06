@@ -8,7 +8,7 @@
 
     <name>Flow Logix BOM</name>
     <description>No-boilerplate dependency versions: tested, compatible versions for Jakarta EE projects</description>
-    <url>https://github.com/flowlogix/flowlogix-bom</url>
+    <url>https://docs.flowlogix.com/components#section-bom</url>
 
     <scm>
         <connection>scm:git:git://github.com/flowlogix/flowlogix-bom.git</connection>
