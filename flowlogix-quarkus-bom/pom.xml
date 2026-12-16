@@ -16,7 +16,7 @@
     <packaging>pom</packaging>
 
     <properties>
-        <quarkus.version>4.0.2</quarkus.version>
+        <quarkus.version>4.0.2.1</quarkus.version>
     </properties>
 
     <dependencyManagement>
@@ -141,7 +141,7 @@
                 <!-- Version mirrors the OmniFaces release it wraps -->
                 <groupId>io.quarkiverse.omnifaces</groupId>
                 <artifactId>quarkus-omnifaces</artifactId>
-                <version>6.5.5.8</version>
+                <version>6.5.5.9</version>
             </dependency>
             <dependency>
                 <!-- Version mirrors the MyFaces release it wraps -->
@@ -152,7 +152,7 @@
             <dependency>
                 <groupId>io.quarkiverse.primefaces</groupId>
                 <artifactId>quarkus-primefaces</artifactId>
-                <version>4.16.4</version>
+                <version>4.16.5</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
